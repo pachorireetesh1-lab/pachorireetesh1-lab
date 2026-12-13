@@ -1,5 +1,5 @@
 # Hi, I'm Reetesh 👋
-B.Tech 2nd Year, CSE (AI & ML)
+B.Tech 2nd Year, CSE (AI & ML)<br>
 Lloyd Institute of Engineering and Technology
 
 ## About Me
